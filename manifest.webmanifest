@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Sala: learn to look",
+  "short_name": "Sala",
+  "description": "Learn art history by looking. Ten playable salas, from Gothic gold to Impressionist light.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0807",
+  "theme_color": "#0c0807",
+  "categories": ["education", "games"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "icons/shot-1.jpg", "sizes": "780x1560", "type": "image/jpeg", "form_factor": "narrow", "label": "Ten salas, opened one by one"},
+    {"src": "icons/shot-2.jpg", "sizes": "780x1560", "type": "image/jpeg", "form_factor": "narrow", "label": "The rooms of a sala"}
+  ]
+}

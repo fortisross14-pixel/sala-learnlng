@@ -20,6 +20,9 @@ Then open http://localhost:8000.
 - `journey.js`, `rooms.js`, `salas*.js`: the works, rooms and questions
 - `more*.js`: the "Learn more" texts
 - `land.js`: the map outlines
+- `sw.js`, `manifest.webmanifest`, `icons/`, `fonts/`: the installable app and its offline copy
 - `img/`, `lay/`, `thumbs*.json`, `sizes.js`: paintings, technique stages, small pictures and picture sizes
+
+It installs as an app from the browser and works offline. Paintings opened with no connection appear softer until they have been downloaded once.
 
 Progress is saved in the browser. Every push to `main` updates the site.

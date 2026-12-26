@@ -18,6 +18,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Stamp the offline version
+        run: |
+          pics=$(git ls-tree HEAD img lay thumbs.json thumbs0.json thumbs2.json thumbs3.json thumbs4.json | sha1sum | cut -c1-12)
+          sed -i "s/sala-app-dev/sala-app-${GITHUB_SHA::12}/; s/sala-pics-dev/sala-pics-$pics/" sw.js
+          grep -q "sala-app-${GITHUB_SHA::12}" sw.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
